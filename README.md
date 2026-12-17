@@ -144,7 +144,7 @@ You can use, copy, and change this project freely. You can also use its code in 
 
 ## Author
 
-Created by **Bardiya Abbachi**
+Created by **Bardiya Abachi**
 
 Built with curiosity and a passion for science.
 
